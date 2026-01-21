@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Krati!</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(180deg, #fff5f8 0%, #e8dbfc 100%);
+            --primary-pink: #ff4d94;
+            --soft-purple: #9b59b6;
+            --card-white: rgba(255, 255, 255, 0.98);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg-gradient);
+            color: #444;
+            text-align: center;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Hero Section */
+        #hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .title { color: var(--primary-pink); font-size: 2rem; margin-bottom: 15px; font-weight: 800; }
+        .subtitle { font-size: 1rem; color: #666; max-width: 280px; margin-bottom: 35px; line-height: 1.6; }
+
+        /* Buttons */
+        .btn {
+            background: var(--primary-pink);
+            color: white;
+            border: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(255, 77, 148, 0.3);
+            transition: 0.3s;
+            width: 85%;
+            max-width: 300px;
+        }
+
+        /* Storyline Cards */
+        #storyline { display: none; padding: 40px 15px; min-height: 100vh; }
+        .card {
+            background: var(--card-white);
+            border-radius: 25px;
+            padding: 35px 25px;
+            margin: 20px auto;
+            max-width: 340px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+            display: none;
+            animation: slideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .card.active { display: block; }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(40px) scale(0.9); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* Gallery Section */
+        #photos { display: none; padding: 30px 15px; background: #fff; }
+        .photo-card { margin-bottom: 50px; text-align: left; }
+        .img-box { width: 100%; border-radius: 20px; margin-bottom: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); overflow: hidden; }
+        .img-box img, .img-box video { width: 100%; display: block; }
+        .caption-title { font-weight: bold; color: var(--primary-pink); font-size: 1.3rem; padding: 0 10px; }
+        .caption-text { color: #666; font-size: 0.95rem; margin-top: 8px; padding: 0 10px; line-height: 1.5; }
+
+        /* Final Message */
+        .final-msg { padding: 60px 20px; background: var(--bg-gradient); border-radius: 30px 30px 0 0; }
+        .final-msg h2 { color: var(--primary-pink); font-size: 1.7rem; line-height: 1.3; }
+        .highlight { color: #d63384; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div id="hero">
+        <h1 class="title">Happy Birthday Krati!💖</h1>
+        <p class="subtitle">Hey You Know What! You're the most adorable human i ever met! 💘</p>
+        <button class="btn" onclick="startStory()">Click to Enter Our World 🪄</button>
+    </div>
+
+    <div id="storyline">
+        <h2 style="color: var(--soft-purple); margin-bottom: 30px;">Happy Birthdayyy Bacchaaa!!!!! ✨</h2>
+        
+        <div class="card active" id="card1">
+            <p>🌟 You're such a kind and wonderful person, and I feel lucky to share such a good bond with you. 💖</p>
+            <button class="btn" onclick="nextCard(1)">Click Here... 💓</button>
+        </div>
+
+        <div class="card" id="card2">
+            <p>💗 May your day be filled with love, laughter, and endless joy. 🌸</p>
+            <button class="btn" onclick="nextCard(2)">Click Here... 💓</button>
+        </div>
+
+        <div class="card" id="card3">
+            <p>🚀 Wishing you success, happiness, and everything your heart desires. ✨</p>
+            <button class="btn" onclick="nextCard(3)">Click Here... 💓</button>
+        </div>
+
+        <div class="card" id="card4">
+            <p>🌟 Stay the amazing girl you are—always spreading positivity around. Have the happiest year ahead! 🥳</p>
+            <button class="btn" onclick="showPhotos()">Enter Our Storylane 🎀</button>
+        </div>
+    </div>
+
+    <div id="photos">
+        <h2 style="font-size: 1.6rem; margin-bottom: 40px; color: var(--soft-purple);">Our Beautiful Moments Together</h2>
+
+        <div class="photo-card">
+            <div class="img-box">
+                <img src="https://ik.imagekit.io/ytdpzmmhw/IMG_4010.jpeg">
+            </div>
+            <div class="caption-title">Her Smile Says It All</div>
+            <p class="caption-text">You're truly one of the sweetest girls I know. ❤️</p>
+        </div>
+
+        <div class="photo-card">
+            <div class="img-box">
+                <video controls playsinline poster="image.png">
+                    <source src="https://ik.imagekit.io/ytdpzmmhw/31C1E60E-3408-4C3B-A57B-4798DF61F595.mov" type="video/quicktime">
+                    <source src="https://ik.imagekit.io/ytdpzmmhw/31C1E60E-3408-4C3B-A57B-4798DF61F595.mov" type="video/mp4">
+                </video>
+            </div>
+            <div class="caption-title">Together Vibes</div>
+            <p class="caption-text">May your journey ahead be filled with happiness and success. 😊💕</p>
+        </div>
+
+        <div class="photo-card">
+            <div class="img-box">
+                <video controls playsinline>
+                    <source src="https://ik.imagekit.io/ytdpzmmhw/0879C838-B235-4A15-8822-D6BAF043DED0.mov" type="video/quicktime">
+                    <source src="https://ik.imagekit.io/ytdpzmmhw/0879C838-B235-4A15-8822-D6BAF043DED0.mov" type="video/mp4">
+                </video>
+            </div>
+            <div class="caption-title">Pretty Soul</div>
+            <p class="caption-text">You make every moment brighter just by being you. 🌸</p>
+        </div>
+
+        <div class="final-msg">
+            <h2>Thank You for the Memories</h2>
+            <p style="color: #666; line-height: 1.7;">Every laugh, every chat, and every moment we've shared has been truly special. 💫</p>
+            <p class="highlight" style="font-size: 1.2rem; margin-top: 20px;">Thankyouh for memories bachaa!! 🥺❤️</p>
+            <br>
+            <button class="btn" onclick="location.reload()">Until We Meet Again 💝</button>
+        </div>
+    </div>
+
+    <script>
+        function startStory() {
+            document.getElementById('hero').style.display = 'none';
+            document.getElementById('storyline').style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+        function nextCard(num) {
+            document.getElementById('card' + num).style.display = 'none';
+            document.getElementById('card' + (num + 1)).style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+        function showPhotos() {
+            document.getElementById('storyline').style.display = 'none';
+            document.getElementById('photos').style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
